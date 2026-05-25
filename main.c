@@ -6,7 +6,7 @@ int balance = 5000;
 char statement[10][100];
 int transactionCount = 0;
 
-// Function to add transaction to mini statement
+// Creating Function to add transaction to mini statement
 void addTransaction(char msg[]) {
     if (transactionCount < 10) {
         strcpy(statement[transactionCount], msg);
@@ -14,7 +14,7 @@ void addTransaction(char msg[]) {
     }
 }
 
-// Function to check balance
+// Creating Function to check balance
 void checkBalance() {
     printf("\n==============================");
     printf("\nCurrent Balance : Rs.%d", balance);
@@ -41,7 +41,7 @@ void depositMoney() {
     }
 }
 
-// Function to withdraw money
+// Function to withdraw money from account
 void withdrawMoney() {
     int amount;
     char msg[100];
@@ -50,7 +50,7 @@ void withdrawMoney() {
     scanf("%d", &amount);
 
     if (amount <= 0) {
-        printf("Invalid amount.\n");
+        printf("Amount Invalid.\n");
     }
     else if (amount > balance) {
         printf("Insufficient balance.\n");
@@ -81,7 +81,7 @@ void miniStatement() {
         }
     }
 
-    printf("Current Balance : Rs.%d\n", balance);
+    printf("Current Account Balance : Rs.%d\n", balance);
     printf("====================================\n");
 }
 
@@ -95,7 +95,7 @@ int main() {
     printf("====================================\n");
 
     // PIN Login
-    printf("Enter your 4-digit PIN : ");
+    printf("Please Enter your 4-digit PIN : ");
     scanf("%d", &pin);
 
     if (pin != correctPin) {
@@ -115,7 +115,7 @@ int main() {
         printf("5. Exit\n");
         printf("================================\n");
 
-        printf("Enter your choice : ");
+        printf("Please Enter your choice : ");
         scanf("%d", &choice);
 
         switch (choice) {
